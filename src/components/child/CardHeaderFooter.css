@@ -1,0 +1,78 @@
+.custom-card {
+  /* background: #fff; */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.custom-header,
+.custom-footer {
+  padding: 16px 24px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.custom-footer {
+  border-top: 1px solid #e0e0e0;
+}
+
+.custom-body {
+  padding: 20px;
+}
+
+.custom-day-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.custom-day-card.enabled {
+  /* background-color: #004dff; */
+  /* color: white; */
+  box-shadow: 0 6px 10px rgba(0, 77, 255, 0.3);
+}
+
+.custom-day-card.enabled:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 77, 255, 0.4);
+}
+
+.custom-day-card.disabled {
+  background-color: #ccc;
+  color: #666;
+  opacity: 0.7;
+}
+
+.btn-active {
+  background-color: #0aaa14;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.btn-active:hover {
+  background-color: #088c10;
+}
+
+.btn-disabled {
+  background-color: #999;
+  color: #eee;
+  cursor: not-allowed;
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

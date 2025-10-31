@@ -1,0 +1,229 @@
+/* WeeklyDataForm.css */
+
+/* Base Animation Styles */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes slideIn {
+    from { 
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to { 
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+  
+  @keyframes colorChange {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* Component Styles */
+  .weekly-data-card {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+  
+  .weekly-data-card:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+    position: relative;
+    padding-bottom: 10px;
+  }
+  
+  .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #004dff, #0aaa14);
+    border-radius: 3px;
+  }
+  
+  .animate-charcter {
+    background-image: linear-gradient(
+      -225deg,
+      #004dff 0%,
+      #0aaa14 29%,
+      #ff1361 67%,
+      #004dff 100%
+    );
+    background-size: auto auto;
+    background-clip: border-box;
+    background-size: 200% auto;
+    color: #fff;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: colorChange 3s linear infinite;
+    display: inline-block;
+  }
+  
+  /* Navigation Tabs */
+  .nav-tabs-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    gap: 10px;
+  }
+  
+  .nav-tab {
+    padding: 10px 20px;
+    border: none;
+    background: #f8f9fa;
+    color: #495057;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .nav-tab:hover {
+    background: #e9ecef;
+    transform: translateY(-2px);
+  }
+  
+  .nav-tab.active {
+    background: linear-gradient(135deg, #004dff, #0aaa14);
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 77, 255, 0.3);
+  }
+  
+  /* Section Containers */
+  .section-container {
+    display: none;
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  .section-container.active {
+    display: block;
+  }
+  
+  /* Card Animations */
+  .slide-in {
+    animation: slideIn 0.5s ease-out;
+  }
+  
+  /* Image Effects */
+  .scale-on-hover {
+    transition: transform 0.3s ease;
+  }
+  
+  .scale-on-hover:hover {
+    transform: scale(1.02);
+  }
+  
+  .preview-image {
+    min-height: 150px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+  }
+  
+  .preview-image:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .fade-in {
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  /* Form Elements */
+  .floating-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #495057;
+    transition: all 0.3s ease;
+  }
+  
+  .input-glow {
+    transition: all 0.3s ease;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+  }
+  
+  .input-glow:focus {
+    border-color: #004dff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 77, 255, 0.25);
+  }
+  
+  .pulse-button {
+    animation: pulse 2s infinite;
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+  }
+  
+  .pulse-button:hover {
+    animation: none;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 15px rgba(0, 77, 255, 0.3);
+  }
+  
+  /* Picture Upload Section */
+  .picture-upload-container {
+    padding: 15px;
+  }
+  
+  .image-preview-container {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  
+  .file-input-wrapper {
+    margin-bottom: 15px;
+  }
+  
+  .instruction-text {
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    padding: 0 10px;
+  }
+  
+  /* Composition Card */
+  .composition-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  }
+  
+  .reference-image-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+  }
