@@ -20,6 +20,9 @@ const SignInLayer = () => {
 
     try {
       console.log("Body-Data.....",email,password);
+      console.log(process.env.REACT_APP_API_URL);
+      console.log(REACT_APP_API_URL);
+
       const res = await fetch(`${REACT_APP_API_URL}/api/auth`, {
         method: "POST",
         headers: {
@@ -154,3 +157,4 @@ const SignInLayer = () => {
 };
 
 export default SignInLayer;
+
